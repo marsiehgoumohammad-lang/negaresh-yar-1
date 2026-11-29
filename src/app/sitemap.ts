@@ -5,7 +5,6 @@ import { ALL_LAWYER_CITIES } from '@/data/lawyers/lawyer-referral-cities';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.negaresh-yar.ir';
-  const lastModified = new Date();
 
   // Static / Core routes
   const coreRoutes = [
@@ -22,7 +21,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/lawyer-partnership',
   ].map((route) => ({
     url: route === '' ? `${baseUrl}/` : `${baseUrl}${route}`,
-    lastModified,
     changeFrequency: 'weekly' as const,
     priority:
       route === ''
@@ -39,7 +37,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Lawyer Referral City Landing Pages (31 Provincial Capitals)
   const lawyerCityRoutes = ALL_LAWYER_CITIES.map((city) => ({
     url: `${baseUrl}/lawyer-referral/${city.slug}`,
-    lastModified,
     changeFrequency: 'weekly' as const,
     priority: 0.85,
   }));
@@ -89,7 +86,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const serviceRoutes = serviceSlugs.map((slug) => ({
     url: `${baseUrl}/services/${slug}`,
-    lastModified,
     changeFrequency: 'weekly' as const,
     priority: 0.9,
   }));
@@ -97,16 +93,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Dynamic Sample document routes (automatically retrieved from Samples Store)
   const publishedSamples = getPublishedSamples();
   const sampleRoutes = publishedSamples.map((sample) => {
-    let date = lastModified;
-    if (sample.updatedAt) {
-      const parsed = new Date(sample.updatedAt);
-      if (!isNaN(parsed.getTime())) {
-        date = parsed;
-      }
-    }
+    const updatedAt = sample.updatedAt ? new Date(sample.updatedAt) : undefined;
     return {
       url: `${baseUrl}/samples/${sample.slug}`,
-      lastModified: date,
+      ...(updatedAt && !Number.isNaN(updatedAt.getTime())
+        ? { lastModified: updatedAt }
+        : {}),
       changeFrequency: 'weekly' as const,
       priority: 0.85,
     };
@@ -115,16 +107,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Dynamic Knowledge article routes (only published articles from Single Source of Truth)
   const publishedArticles = await getPublishedArticles();
   const knowledgeRoutes = publishedArticles.map((art) => {
-    let date = lastModified;
-    if (art.updatedAt) {
-      const parsed = new Date(art.updatedAt);
-      if (!isNaN(parsed.getTime())) {
-        date = parsed;
-      }
-    }
+    const updatedAt = art.updatedAt ? new Date(art.updatedAt) : undefined;
     return {
       url: `${baseUrl}/knowledge/${art.slug}`,
-      lastModified: date,
+      ...(updatedAt && !Number.isNaN(updatedAt.getTime())
+        ? { lastModified: updatedAt }
+        : {}),
       changeFrequency: 'weekly' as const,
       priority: 0.8,
     };
