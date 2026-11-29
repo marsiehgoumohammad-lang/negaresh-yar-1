@@ -189,7 +189,7 @@ export const falseWitnessInquiryData: ServiceLandingData = {
 };
 
 export const falseWitnessInquiryMetadata: Metadata = {
-  title: 'تنظیم لایحه استعلام حضور شاهد و رد شهادت کذب | نگارش یار',
+  title: 'تنظیم لایحه استعلام حضور شاهد و رد شهادت کذب',
   description: 'نگارش تخصصی و مستدل لایحه تقاضای استعلام رسمی حضور شاهد در صحنه واقعه، جرح شاهد مستند به ماده ۲۳۴ قانون آیین دادرسی مدنی و بی اثر کردن شهادت دروغین در دادگاه.',
   keywords: [
     'استعلام حضور شاهد',

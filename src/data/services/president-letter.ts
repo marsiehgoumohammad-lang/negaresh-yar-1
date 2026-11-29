@@ -337,7 +337,7 @@ export const presidentLetterData: ServiceLandingData = {
 };
 
 export const presidentLetterMetadata: Metadata = {
-  title: 'نگارش نامه به رئیس جمهور و سامانه ۱۱۱ | نگارش یار',
+  title: 'نگارش نامه به رئیس جمهور و سامانه ۱۱۱',
   description: 'تنظیم تخصصی و رسمی نامه به رئیس جمهور و مرکز ارتباطات مردمی ریاست جمهوری (سامد ۱۱۱)، درخواست های وام، معیشتی، مسکن و مشکلات اداری.',
   keywords: [
     'نامه به رئیس جمهور',

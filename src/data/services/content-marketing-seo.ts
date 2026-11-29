@@ -251,7 +251,7 @@ export const contentMarketingSeoData: ServiceLandingData = {
 };
 
 export const contentMarketingSeoMetadata: Metadata = {
-  title: 'خدمات تولید محتوا، نگارش مقاله سایت و سئو محتوایی | نگارش یار',
+  title: 'خدمات تولید محتوا، نگارش مقاله سایت و سئو محتوایی',
   description: 'خدمات تخصصی تولید محتوای متنی، نگارش مقاله سئو برای وب سایت، سناریونویسی و محتوای اینستاگرام، بازنویسی متون و ویراستاری تخصصی در نگارش یار.',
   keywords: [
     'تولید محتوا',
