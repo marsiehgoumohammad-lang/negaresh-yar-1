@@ -6,7 +6,7 @@ import { DebtDelayCalculatorClient } from '@/components/calculators/DebtDelayCal
 import { ChevronLeft, Calculator, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'محاسبه آنلاین خسارت تاخیر تادیه دین و چک (ماده ۵۲۲) - نگارش یار',
+  title: 'محاسبه آنلاین خسارت تاخیر تادیه دین و چک (ماده ۵۲۲)',
   description:
     'محاسبه آنلاین و دقیق خسارت تاخیر تادیه بدهی، چک صیادی، سفته و دیون مالی بر اساس ماده ۵۲۲ قانون آیین دادرسی مدنی و شاخص تورم رسمی بانک مرکزی.',
   keywords: [

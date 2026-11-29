@@ -6,7 +6,7 @@ import { MehriehCalculatorClient } from '@/components/calculators/MehriehCalcula
 import { ChevronLeft, Calculator, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'محاسبه آنلاین مهریه به نرخ روز با شاخص تورم بانک مرکزی ۱۴۰۳ - نگارش یار',
+  title: 'محاسبه آنلاین مهریه به نرخ روز با شاخص تورم بانک مرکزی ۱۴۰۳',
   description:
     'محاسبه آنلاین و رایگان مهریه وجه نقد به نرخ روز بر اساس آخرین جدول شاخص تورم بانک مرکزی جمهوری اسلامی ایران، طبق آیین‌نامه اجرایی تبصره الحاقی به ماده ۱۰۸۲ قانون مدنی.',
   keywords: [

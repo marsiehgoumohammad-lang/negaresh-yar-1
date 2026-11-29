@@ -5,7 +5,7 @@ import { Container } from '@/components/ui/container';
 import { Calculator, Coins, TrendingUp, ShieldAlert, ArrowLeft, CheckCircle2, FileText, Scale } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'محاسبه‌گرهای حقوقی آنلاین | محاسبه مهریه، تاخیر تادیه بدهی و دیه ۱۴۰۳ - نگارش یار',
+  title: 'محاسبه گرهای حقوقی آنلاین | محاسبه مهریه، تاخیر تادیه بدهی و دیه ۱۴۰۳',
   description:
     'محاسبه‌گر آنلاین حقوقی نگارش یار: محاسبه مهریه به نرخ روز با شاخص رسمی تورم بانک مرکزی، محاسبه خسارت تاخیر تادیه بدهی و دین (ماده ۵۲۲)، محاسبه نرخ دیه سال ۱۴۰۳، اعضای بدن و ماه‌های حرام.',
   keywords: [
