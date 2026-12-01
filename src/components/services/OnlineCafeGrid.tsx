@@ -233,6 +233,23 @@ export function OnlineCafeGrid() {
                 </Link>
               </div>
 
+              {cat.id === 'travel-tickets' && (
+                <div className="rounded-2xl border border-slate-800 bg-[#070B15] p-5 space-y-2">
+                  <h4 className="text-base font-bold text-white">راهنمای سفر زائران عرب به مشهد</h4>
+                  <p className="text-sm leading-7 text-slate-300">
+                    زائرانی که از عراق قصد سفر به مشهد را دارند، می توانند برای آشنایی با مسیرهای هوایی و زمینی، مدارک سفر و نکات پیش از حرکت،
+                    {' '}
+                    <Link
+                      href="https://hossein-mashhad-tourism.vercel.app/mashhad-from-iraq"
+                      className="font-bold text-[#E5C158] underline underline-offset-4 hover:text-white"
+                    >
+                      راهنمای سفر از عراق به مشهد
+                    </Link>
+                    {' '}را در وب سایت حسین مطالعه کنند.
+                  </p>
+                </div>
+              )}
+
               {/* Subservices Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {cat.services.map((service, sIdx) => (
