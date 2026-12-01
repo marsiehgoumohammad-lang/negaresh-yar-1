@@ -203,15 +203,6 @@ export const sampleNafaqahClaimPetitionData: SampleDocument = {
     },
   ],
 
-  relatedArticles: [
-    {
-      title: 'راهنمای عربی ازدواج موقت در ایران',
-      href: 'https://hossein-mashhad-tourism.vercel.app/temporary-marriage-iran-legal-guide',
-      desc: 'این راهنمای آموزشی به زبان عربی، شرایط قانونی عقد موقت در ایران و تفاوت احکام نفقه در ازدواج دائم و موقت را برای مخاطبان عرب زبان توضیح می دهد.',
-      badge: 'راهنمای تکمیلی',
-    },
-  ],
-
   ctaTitle: 'نیاز به تنظیم دادخواست مطالبه نفقه و دستور موقت فوری دارید؟',
   ctaDescription:
     'متخصصان نگارش یار دادخواست شما را با رعایت دقیق بندهای قانون حمایت خانواده و دستور موقت فوری تنظیم می‌نمایند.',
