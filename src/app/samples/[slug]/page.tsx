@@ -384,6 +384,8 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
             </p>
             <a
               href="https://hossein-mashhad-tourism.vercel.app/temporary-marriage-iran-legal-guide"
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-3 inline-flex font-bold text-[#E5C158] underline underline-offset-4 hover:text-white"
             >
               مطالعه راهنمای عربی ازدواج موقت در ایران
