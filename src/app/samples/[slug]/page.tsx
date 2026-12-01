@@ -366,6 +366,33 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
       />
       <SampleLandingPageTemplate data={sample} />
+      {slug === 'nafaqah-claim-petition' && (
+        <section
+          aria-labelledby="temporary-marriage-reference-title"
+          dir="rtl"
+          className="mx-auto mt-8 w-full max-w-5xl px-4 pb-8"
+        >
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-6">
+            <h2
+              id="temporary-marriage-reference-title"
+              className="text-base font-bold text-white sm:text-lg"
+            >
+              راهنمای تکمیلی درباره ازدواج موقت در ایران
+            </h2>
+            <p className="mt-2 text-sm leading-7 text-slate-300">
+              برای آشنایی مخاطبان عرب زبان با شرایط قانونی عقد موقت در ایران و تفاوت برخی احکام آن با ازدواج دائم، این راهنمای آموزشی را مطالعه کنید:
+            </p>
+            <a
+              href="https://hossein-mashhad-tourism.vercel.app/temporary-marriage-iran-legal-guide"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex font-bold text-[#E5C158] underline underline-offset-4 hover:text-white"
+            >
+              مطالعه راهنمای عربی ازدواج موقت در ایران
+            </a>
+          </div>
+        </section>
+      )}
     </>
   );
 }
