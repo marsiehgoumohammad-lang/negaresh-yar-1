@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { AdministrativeLettersPillarClient } from '@/components/samples/AdministrativeLettersPillarClient';
 
 export const metadata: Metadata = {
-  title: 'مرجع جامع نمونه نامه اداری و متن درخواست رسمی [دانلود و کپی] | نگارش یار',
+  title: 'مرجع جامع نمونه نامه اداری و متن درخواست رسمی [دانلود و کپی]',
   description:
     'دانلود و کپی الگوهای استاندارد نمونه نامه اداری، متن درخواست رسمی، عریضه نویسی به سازمان ها، شهرداری، بانک و تامین اجتماعی همراه با فرمول نگارش و تنظیم اختصاصی در نگارش یار.',
   keywords: [

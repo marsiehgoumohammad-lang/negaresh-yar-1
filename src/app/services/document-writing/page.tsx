@@ -23,7 +23,7 @@ import { ThreeServiceDiscovery } from '@/components/common/ThreeServiceDiscovery
 import { OFFICIAL_PHONE, OFFICIAL_INTL_PHONE, generateMessengerLinks } from '@/lib/messengers-links';
 
 export const metadata: Metadata = {
-  title: 'خدمات تخصصی تنظیم نامه اداری، دادخواست و اسناد حقوقی | نگارش یار',
+  title: 'خدمات تخصصی تنظیم نامه اداری، دادخواست و اسناد حقوقی',
   description:
     'تنظیم حرفه‌ای انواع نامه‌های اداری، عریضه، لوایح دفاعیه، دادخواست، شکواییه و استشهادیه کاملاً منطبق بر موازین دبیرخانه‌ای و رویه قضایی با پشتیبانی و تحویل فوری.',
   keywords: [

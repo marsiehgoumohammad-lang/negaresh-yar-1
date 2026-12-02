@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { LawyerPartnershipTemplate } from '@/components/lawyers/LawyerPartnershipTemplate';
 
 export const metadata: Metadata = {
-  title: 'همکاری با وکلای دادگستری در سراسر کشور | نگارش یار',
+  title: 'همکاری با وکلای دادگستری در سراسر کشور',
   description:
     'دعوت به همکاری از وکلای پایه یک دادگستری در ۳۱ استان ایران جهت ارجاع پرونده‌های تخصصی با حفظ محرمانگی کامل و پایبندی به انصاف مالی.',
   alternates: {
