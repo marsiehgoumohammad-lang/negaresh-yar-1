@@ -7,7 +7,7 @@ export const onlineJudicialServicesGuideData: KnowledgeArticleData = {
   h1Title: 'راهنمای کامل دفاتر خدمات قضایی آنلاین و غیرحضوری (adliran.ir)',
   heroSubtitle: 'راهنمای بهره مندی از درگاه خدمات الکترونیک قضایی عدل ایران (adliran.ir)؛ آشنایی با ثبت الکترونیک دادخواست، شکواییه، اظهارنامه، ثبت نام ثنا و پیگیری روند پرونده ها از طریق سامانه های رسمی قوه قضائیه.',
   readTime: '۱۰ دقیقه مطالعه',
-  lastUpdated: 'مرداد ۱۴۰۵',
+  lastUpdated: '۱۱ آذر ۱۴۰۵',
   heroTrustChips: [
     'راهنمای درگاه خدمات الکترونیک قضایی عدل ایران',
     'آشنایی با مراحل ثبت دادخواست، شکواییه و اظهارنامه',
@@ -195,6 +195,12 @@ export const onlineJudicialServicesGuideData: KnowledgeArticleData = {
       desc: 'راهنمای ثبت نام و دریافت ابلاغیه های دادگستری آنلاین.',
       category: 'سامانه ثنا',
     },
+    {
+      title: 'جستجوی وکیل مرکز وکلا و کانون وکلا',
+      href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+      desc: 'راهنمای استعلام وکیل و بررسی وضعیت پروانه در درگاه های رسمی.',
+      category: 'وکالت و خدمات قضایی',
+    },
   ],
 
   ctaTitle: 'نیاز به تنظیم دقیق دادخواست یا شکواییه پیش از ثبت در سامانه دارید؟',
@@ -204,9 +210,12 @@ export const onlineJudicialServicesGuideData: KnowledgeArticleData = {
 };
 
 export const onlineJudicialServicesGuideMetadata: KnowledgeMetadata = {
-  title: 'دفاتر خدمات قضایی آنلاین و غیرحضوری (adliran.ir) | راهنمای ثبت | نگارش یار',
-  description: 'آموزش کامل ثبت ۱۰۰٪ آنلاین دادخواست، شکواییه، اظهارنامه، ثنا و گواهی عدم سوء پیشینه در دفتر خدمات قضایی غیر حضوری عدل ایران بدون مراجعه حضوری.',
+  title: 'خدمات الکترونیک قضایی و سامانه خدمات الکترونیک قضایی | راهنمای عدل ایران',
+  description: 'راهنمای سامانه خدمات الکترونیک قضایی عدل ایران؛ ثبت دادخواست و شکواییه، مشاهده ابلاغیه، پیگیری پرونده و خدمات غیرحضوری ثنا، همراه با موارد نیازمند مراجعه حضوری.',
   keywords: [
+    'سامانه خدمات الکترونیک قضایی',
+    'خدمات الکترونیک قضایی',
+    'دفتر خدمات قضایی غیر حضوری',
     'دفتر خدمات قضایی آنلاین',
     'دفتر خدمات الکترونیک قضایی غیرحضوری',
     'ثبت دادخواست آنلاین عدل ایران',
@@ -222,8 +231,8 @@ export const onlineJudicialServicesGuideMetadata: KnowledgeMetadata = {
     canonical: 'https://www.negaresh-yar.ir/knowledge/online-judicial-services-guide',
   },
   openGraph: {
-    title: 'دفاتر خدمات قضایی آنلاین و غیرحضوری (adliran.ir) | نگارش یار',
-    description: 'دستاورد بزرگ قوه قضائیه؛ ثبت ۱۰۰٪ آنلاین دادخواست، شکواییه و ثنا بدون نیاز به مراجعه حضوری.',
+    title: 'خدمات الکترونیک قضایی و سامانه خدمات الکترونیک قضایی | راهنمای عدل ایران | نگارش یار',
+    description: 'راهنمای خدمات الکترونیک قضایی عدل ایران؛ ثبت دادخواست و شکواییه، مشاهده ابلاغیه و پیگیری پرونده، با تفکیک خدمات غیرحضوری از موارد نیازمند مراجعه.',
     url: 'https://www.negaresh-yar.ir/knowledge/online-judicial-services-guide',
     siteName: 'نگارش یار',
     type: 'article',

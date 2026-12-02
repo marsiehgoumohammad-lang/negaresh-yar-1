@@ -8,7 +8,7 @@ export const howToSearchAndVerifyLawyerGuideData: KnowledgeArticleData = {
   h1Title: 'جستجوی وکیل کانون وکلا و مرکز وکلا؛ راهنمای استعلام پروانه وکالت و پیشگیری از کلاهبرداری',
   heroSubtitle: 'راهنمای مرحله به مرحله جستجوی وکیل پایه یک دادگستری در سامانه ۲۳۰۵۵ مرکز وکلا و پرتال رسمی کانون وکلای دادگستری (icbar)، استعلام اصالت پروانه، تفاوت کارآموز و وکیل پایه یک و نکات امضای قرارداد الکترونیک وکالت در ثنا.',
   readTime: '۱۰ دقیقه مطالعه',
-  lastUpdated: 'فروردین ۱۴۰۵',
+  lastUpdated: '۱۱ آذر ۱۴۰۵',
   heroTrustChips: [
     'سامانه ملی مرکز وکلا، کارشناسان رسمی و مشاوران خانواده (23055.ir)',
     'سامانه های کانون های وکلای دادگستری (icbar.ir و صندوق حمایت)',
@@ -200,6 +200,15 @@ export const howToSearchAndVerifyLawyerGuideData: KnowledgeArticleData = {
     },
   ],
 
+  relatedArticles: [
+    {
+      title: 'سامانه خودکاربری وکلا عدل ایران',
+      href: '/knowledge/legal-self-service-guide',
+      desc: 'راهنمای فعال سازی کارتابل و ثبت لایحه برای وکلا و دانش آموختگان حقوق.',
+      category: 'خدمات قضایی',
+    },
+  ],
+
   relatedSamples: [
     {
       title: 'نمونه لایحه اعلام عزل وکیل در دادگاه',
@@ -222,8 +231,8 @@ export const howToSearchAndVerifyLawyerGuideData: KnowledgeArticleData = {
 };
 
 export const howToSearchAndVerifyLawyerGuideMetadata: Metadata = {
-  title: 'جستجوی وکیل کانون وکلا و مرکز وکلا؛ راهنمای استعلام پروانه وکالت | نگارش یار',
-  description: 'آموزش گام به گام جستجوی وکیل در سامانه ۲۳۰۵۵ مرکز وکلا و کانون وکلای دادگستری icbar، استعلام پروانه وکالت، تفاوت کارآموز با پایه یک و پیشگیری از کلاهبرداری.',
+  title: 'جستجوی وکیل مرکز وکلا | استعلام وکیل با شماره پروانه و کانون وکلا | نگارش یار',
+  description: 'جستجوی وکیل مرکز وکلا و کانون وکلا از درگاه های رسمی ۲۳۰۵۵ و icbar؛ آموزش استعلام وکیل با شماره پروانه، بررسی وضعیت پروانه و تشخیص وکیل مجاز.',
   keywords: [
     'جستجوی وکیل مرکز وکلا',
     'جستجوی وکیل کانون وکلا',
@@ -240,8 +249,8 @@ export const howToSearchAndVerifyLawyerGuideMetadata: Metadata = {
     canonical: 'https://www.negaresh-yar.ir/knowledge/how-to-search-and-verify-lawyer-guide',
   },
   openGraph: {
-    title: 'جستجوی وکیل کانون وکلا و مرکز وکلا؛ راهنمای استعلام پروانه وکالت | نگارش یار',
-    description: 'آموزش استعلام پروانه وکیل در درگاه های ۲۳۰۵۵ و icbar، بررسی سوابق و وضعیت فعالیت وکلای پایه یک و ضوابط قرارداد ثنا.',
+    title: 'جستجوی وکیل مرکز وکلا | استعلام وکیل با شماره پروانه و کانون وکلا | نگارش یار',
+    description: 'جستجوی وکیل مرکز وکلا و استعلام پروانه وکالت از درگاه های رسمی ۲۳۰۵۵ و icbar؛ بررسی وضعیت فعالیت وکیل و تفاوت کارآموز با وکیل پایه یک.',
     url: 'https://www.negaresh-yar.ir/knowledge/how-to-search-and-verify-lawyer-guide',
     siteName: 'نگارش یار',
     locale: 'fa_IR',
@@ -249,7 +258,7 @@ export const howToSearchAndVerifyLawyerGuideMetadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'جستجوی وکیل کانون وکلا و مرکز وکلا | نگارش یار',
-    description: 'راهنمای جامع استعلام آنلاین پروانه وکالت دادگستری.',
+    title: 'جستجوی وکیل مرکز وکلا | استعلام وکیل با شماره پروانه | نگارش یار',
+    description: 'جستجوی وکیل مرکز وکلا و استعلام پروانه وکالت از درگاه های رسمی ۲۳۰۵۵ و icbar.',
   },
 };

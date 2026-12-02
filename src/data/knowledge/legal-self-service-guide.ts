@@ -7,7 +7,7 @@ export const legalSelfServiceGuideData: KnowledgeArticleData = {
   h1Title: 'راهنمای جامع خودکاربری افراد دارای دانش حقوقی در سامانه عدل ایران',
   heroSubtitle: 'تحولی بنیادین در درگاه خدمات الکترونیک قضایی؛ آموزش نحوه فعال‌سازی کارتابل خودکاربری برای دانش‌آموختگان حقوق، وکلای دادگستری، کارشناسان و حقوق‌دانان جهت ثبت آنلاین دادخواست، شکواییه و لایحه بدون مراجعه حضوری.',
   readTime: '۱۱ دقیقه مطالعه',
-  lastUpdated: 'مرداد ۱۴۰۵',
+  lastUpdated: '۱۱ آذر ۱۴۰۵',
   heroTrustChips: [
     'سامانه رسمی خودکاربری عدل ایران (adliran.ir)',
     'ثبت ۲۴ ساعته دادخواست، شکواییه و لایحه بدون صف',
@@ -194,7 +194,7 @@ export const legalSelfServiceGuideData: KnowledgeArticleData = {
     {
       title: 'راهنمای دفاتر خدمات قضایی آنلاین و غیرحضوری',
       href: '/knowledge/online-judicial-services-guide',
-      desc: 'آموزش استفاده ۱۰۰٪ غیرحضوری از خدمات دفاتر الکترونیک قضایی.',
+      desc: 'راهنمای خدمات غیرحضوری و مواردی که ممکن است مراجعه حضوری لازم داشته باشد.',
       category: 'خدمات قضایی',
     },
     {
@@ -202,6 +202,12 @@ export const legalSelfServiceGuideData: KnowledgeArticleData = {
       href: '/knowledge/what-is-e-notification',
       desc: 'راهنمای ثبت‌نام و دریافت ابلاغیه‌های دادگستری آنلاین.',
       category: 'سامانه ثنا',
+    },
+    {
+      title: 'جستجوی وکیل مرکز وکلا و کانون وکلا',
+      href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+      desc: 'راهنمای بررسی پروانه و وضعیت فعالیت وکیل در درگاه های رسمی.',
+      category: 'وکالت',
     },
   ],
 
@@ -212,9 +218,11 @@ export const legalSelfServiceGuideData: KnowledgeArticleData = {
 };
 
 export const legalSelfServiceGuideMetadata: KnowledgeMetadata = {
-  title: 'راهنمای تصویری سامانه خودکاربری اشخاص (ثبت دادخواست بدون وکیل) | نگارش یار',
-  description: 'آموزش گام‌به‌گام و تصویری ثبت دادخواست و شکواییه در سامانه خودکاربری قوه قضاییه بدون نیاز به مراجعه حضوری یا وکیل.',
+  title: 'سامانه خودکاربری وکلا عدل ایران | راهنمای فعال سازی کارتابل و ثبت لایحه | نگارش یار',
+  description: 'راهنمای سامانه خودکاربری وکلا عدل ایران؛ شرایط فعال سازی کارتابل برای وکلای دادگستری، کارآموزان و دانش آموختگان حقوق و مراحل ثبت دادخواست، شکواییه و لایحه.',
   keywords: [
+    'خودکاربری وکلا عدل ایران',
+    'سامانه خودکاربری وکلا',
     'سامانه خودکاربری اشخاص',
     'سامانه خودکاربری اشخاص حقیقی',
     'ثبت دادخواست بدون وکیل',
@@ -235,8 +243,8 @@ export const legalSelfServiceGuideMetadata: KnowledgeMetadata = {
     canonical: 'https://www.negaresh-yar.ir/knowledge/legal-self-service-guide',
   },
   openGraph: {
-    title: 'راهنمای تصویری سامانه خودکاربری اشخاص (ثبت دادخواست بدون وکیل) | نگارش یار',
-    description: 'آموزش گام‌به‌گام و تصویری ثبت دادخواست و شکواییه در سامانه خودکاربری قوه قضاییه بدون نیاز به مراجعه حضوری یا وکیل.',
+    title: 'سامانه خودکاربری وکلا عدل ایران | راهنمای فعال سازی کارتابل و ثبت لایحه | نگارش یار',
+    description: 'راهنمای سامانه خودکاربری وکلا عدل ایران؛ شرایط فعال سازی کارتابل برای وکلای دادگستری، کارآموزان و دانش آموختگان حقوق و مراحل ثبت دادخواست، شکواییه و لایحه.',
     url: 'https://www.negaresh-yar.ir/knowledge/legal-self-service-guide',
     siteName: 'نگارش یار',
     type: 'article',
