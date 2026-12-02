@@ -305,7 +305,7 @@ export const contractDraftingData: ServiceLandingData = {
 };
 
 export const contractDraftingMetadata: Metadata = {
-  title: 'تنظیم تخصصی و بازبینی قراردادها و توافق نامه ها | نگارش یار',
+  title: 'تنظیم تخصصی و بازبینی قراردادها و توافق نامه ها',
   description: 'تنظیم و بازبینی اختصاصی انواع قراردادهای ملکی، تجاری، استخدامی، مشارکت و صلح بر اساس قانون مدنی و الزامات ثبتی با شروط وجه التزام در نگارش یار.',
   keywords: [
     'تنظیم قرارداد',

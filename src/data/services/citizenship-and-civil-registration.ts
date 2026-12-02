@@ -242,7 +242,7 @@ export const citizenshipAndCivilRegistrationData: ServiceLandingData = {
 };
 
 export const citizenshipAndCivilRegistrationMetadata: Metadata = {
-  title: 'تنظیم لوایح و دادخواستهای تابعیت، اثبات نسب و ثبت احوال | نگارش یار',
+  title: 'تنظیم لوایح و دادخواستهای تابعیت، اثبات نسب و ثبت احوال',
   description: 'نگارش تخصصی دادخواست اثبات نسب و صدور شناسنامه (رای ۷۴۸)، درخواست تابعیت مادر ایرانی (قانون ۹۸)، احراز ماده ۹۷۶ و اعتراض به رای هیات حل اختلاف ثبت احوال.',
   keywords: [
     'تنظیم دادخواست اثبات نسب',

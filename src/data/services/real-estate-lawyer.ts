@@ -285,7 +285,7 @@ export const realEstateLawyerData: ServiceLandingData = {
 };
 
 export const realEstateLawyerMetadata: Metadata = {
-  title: 'راهنمای انتخاب وکیل ملکی و تنظیم لایحه دعاوی املاک | نگارش یار',
+  title: 'راهنمای انتخاب وکیل ملکی و تنظیم لایحه دعاوی املاک',
   description: 'راهنمای جامع انتخاب وکیل ملکی متخصص در دعاوی الزام به تنظیم سند، مشارکت در ساخت، سرقفلی و خلع ید همراه با تنظیم لایحه دفاعیه تخصصی دادگاه در نگارش یار.',
   keywords: [
     'وکیل ملکی',

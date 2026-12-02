@@ -236,7 +236,7 @@ export function MehriehCalculatorClient() {
               >
                 {AVAILABLE_YEARS.filter((y) => y >= marriageYear).map((y) => (
                   <option key={y} value={y} className="bg-slate-900 text-white">
-                    سال {y} {y === 1403 ? '(سال جاری)' : ''}
+                    سال {y} {y === 1403 ? '(آخرین شاخص موجود)' : ''}
                   </option>
                 ))}
               </select>

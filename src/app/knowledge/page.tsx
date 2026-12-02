@@ -4,7 +4,7 @@ import { KnowledgeHubClient } from '@/components/knowledge/KnowledgeHubClient';
 import { getPublishedArticles } from '@/lib/stores/articles-store';
 
 export const metadata: Metadata = {
-  title: 'پایگاه دانش حقوقی و اداری [آموزش گام‌به‌گام + دانلود رایگان نمونه] | نگارش یار',
+  title: 'پایگاه دانش حقوقی و اداری [آموزش گام به گام + دانلود رایگان نمونه]',
   description:
     'مرجع تخصصی مقالات و راهنماهای حقوقی و اداری؛ آموزش صفر تا صد تنظیم دادخواست، شکواییه، لایحه و نامه اداری همراه با مواد قانونی و مشاوره رایگان در نگارش یار.',
   keywords: [
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
     canonical: 'https://www.negaresh-yar.ir/knowledge',
   },
   openGraph: {
-    title: 'پایگاه دانش حقوقی و اداری [آموزش گام‌به‌گام + دانلود رایگان نمونه] | نگارش یار',
-    description: 'مرجع تخصصی آموزش‌های حقوقی و اداری به زبان ساده، استناد به قوانین، دانلود رایگان نمونه‌ها و مشاوره تنظیم در نگارش یار.',
+    title: 'پایگاه دانش حقوقی و اداری [آموزش گام به گام + دانلود رایگان نمونه]',
+    description: 'مرجع تخصصی آموزش های حقوقی و اداری به زبان ساده، استناد به قوانین، دانلود رایگان نمونه ها و مشاوره تنظیم در نگارش یار.',
     url: 'https://www.negaresh-yar.ir/knowledge',
     siteName: 'نگارش یار',
     type: 'website',
@@ -37,8 +37,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'پایگاه دانش حقوقی و اداری [آموزش گام‌به‌گام + دانلود رایگان نمونه] | نگارش یار',
-    description: 'آموزش صفر تا صد تنظیم اوراق قضایی و نامه‌های اداری همراه با مواد قانونی در نگارش یار.',
+    title: 'پایگاه دانش حقوقی و اداری [آموزش گام به گام + دانلود رایگان نمونه]',
+    description: 'آموزش صفر تا صد تنظیم اوراق قضایی و نامه های اداری همراه با مواد قانونی در نگارش یار.',
     images: ['https://www.negaresh-yar.ir/og-image.png'],
   },
 };

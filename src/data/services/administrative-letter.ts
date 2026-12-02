@@ -373,7 +373,7 @@ export const administrativeLetterData: ServiceLandingData = {
 };
 
 export const administrativeLetterMetadata: Metadata = {
-  title: 'تنظیم نامه اداری و درخواست رسمی اختصاصی | نگارش یار',
+  title: 'تنظیم نامه اداری و درخواست رسمی اختصاصی',
   description: 'سفارش تنظیم نامه اداری و درخواست رسمی متناسب با موضوع، مخاطب و هدف شما. متن با لحن رسمی و ساختار مناسب مکاتبات اداری تنظیم می شود.',
   keywords: [
     'تنظیم نامه اداری',

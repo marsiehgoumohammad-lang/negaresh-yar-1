@@ -4,7 +4,7 @@ import { Container } from '@/components/ui/container';
 import { ContactForm } from '@/components/forms/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'تماس با ما | پشتیبانی و ارتباط با نگارش یار',
+  title: 'تماس با ما | پشتیبانی و راه های ارتباطی',
   description: 'راه‌های ارتباطی با پشتیبانی سامانه نگارش یار. شماره تماس، آدرس و فرم ارتباط مستقیم.',
   alternates: {
     canonical: 'https://www.negaresh-yar.ir/contact',

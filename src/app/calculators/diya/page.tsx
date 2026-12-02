@@ -6,7 +6,7 @@ import { DiyaCalculatorClient } from '@/components/calculators/DiyaCalculatorCli
 import { ChevronLeft, Calculator, ArrowLeft } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'محاسبه آنلاین دیه سال ۱۴۰۳ و اعضای بدن (جدول جراحات) - نگارش یار',
+  title: 'محاسبه آنلاین دیه سال ۱۴۰۳ و اعضای بدن (جدول جراحات)',
   description:
     'محاسبه‌گر آنلاین دیه سال ۱۴۰۳ مصوب قوه قضاییه (۱.۲ میلیارد تومان عادی و ۱.۶ میلیارد تومان ماه حرام)، محاسبه درصد ارش پزشکی قانونی، انواع جراحات (حارصه تا مامومه) و شکستگی استخوان.',
   keywords: [

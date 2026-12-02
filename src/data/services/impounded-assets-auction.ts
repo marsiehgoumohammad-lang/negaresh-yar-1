@@ -232,7 +232,7 @@ export const impoundedAssetsAuctionData: ServiceLandingData = {
 };
 
 export const impoundedAssetsAuctionMetadata: Metadata = {
- title: 'شرکت در مزایده سازمان اموال تملیکی و ستاد ایران | نگارش یار',
+ title: 'شرکت در مزایده سازمان اموال تملیکی و ستاد ایران',
  description: 'خدمات کامل ثبت نام، احراز هویت، واریز ودیعه و شرکت در مزایده های سازمان جمع آوری و فروش اموال تملیکی، حراج آنلاین خودروهای خارجی، کالا و اموال گمرکی.',
  keywords: [
  'مزایده اموال تملیکی',

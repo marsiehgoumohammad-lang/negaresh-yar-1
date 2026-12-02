@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import { ContractsPillarClient } from '@/components/samples/ContractsPillarClient';
 
 export const metadata: Metadata = {
-  title: 'مرجع جامع نمونه قراردادها و توافق نامه های رسمی [دانلود و کپی رایگان] | نگارش یار',
+  title: 'مرجع جامع نمونه قراردادها و توافق نامه های رسمی [دانلود و کپی رایگان]',
   description:
     'دانلود و کپی رایگان ۲۸ نمونه قرارداد استاندارد ملکی، اجاره، مبایعه نامه خودرو، استخدام و پیمانکاری، مشارکت تجاری و صلح نامه مستند به قانون مدنی با نکات طلایی و تنظیم اختصاصی در نگارش یار.',
   keywords: [

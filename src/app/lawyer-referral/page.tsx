@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import { LawyerPillarTemplate } from '@/components/lawyers/LawyerPillarTemplate';
 
 export const metadata: Metadata = {
-  title: 'معرفی وکیل منصف و انتخاب وکیل مناسب پرونده | هزینه و دستمزد منصفانه - نگارش یار',
+  title: 'معرفی وکیل منصف و انتخاب وکیل مناسب پرونده | هزینه و دستمزد منصفانه',
   description:
     'راهنمای جامع انتخاب وکیل مناسب پرونده و معرفی وکیل منصف در تهران، مشهد، کرج، اصفهان و سراسر کشور. شفافیت هزینه وکیل، دستمزد و حق‌الوکاله عادلانه متناسب با توان مالی موکل.',
   keywords: [

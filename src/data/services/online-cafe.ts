@@ -2,7 +2,7 @@ import { ServiceLandingData } from '@/components/services/LandingPageTemplate';
 import { Metadata } from 'next';
 
 export const onlineCafeMetadata: Metadata = {
-  title: 'کافی نت آنلاین و غیرحضوری مشهد و سراسر کشور | نگارش یار',
+  title: 'کافی نت آنلاین و غیرحضوری مشهد و سراسر کشور',
   description:
     'خدمات کافی نت آنلاین و غیرحضوری در مشهد و سراسر کشور. ثبت نام ثنا، ابلاغیه، سخا، گذرنامه، خلافی خودرو، تعویض پلاک، اظهارنامه مالیاتی، ثبت نام دانشگاه، وام و عریضه‌نویسی.',
   keywords: [

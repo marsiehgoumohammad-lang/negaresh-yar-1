@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     fallbackStaticTitle ||
     ''
   ).trim();
-  const cleanTitle = rawTitle.replace(/\s*[-|]\s*نگارش یار\s*$/g, '').trim();
+  const cleanTitle = rawTitle.replace(/(?:\s*[-|]\s*نگارش یار\s*)+$/g, '').trim();
   const baseTitle = cleanTitle;
   const fullSeoTitle = `${cleanTitle} | نگارش یار`;
 
