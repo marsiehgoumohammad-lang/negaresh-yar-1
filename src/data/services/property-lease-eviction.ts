@@ -314,7 +314,7 @@ export const propertyLeaseEvictionData: ServiceLandingData = {
 };
 
 export const propertyLeaseEvictionMetadata: Metadata = {
-  title: 'تنظیم دادخواست و لوایح دعاوی ملکی، اجاره و تخلیه | نگارش یار',
+  title: 'تنظیم دادخواست و لوایح دعاوی ملکی، اجاره و تخلیه',
   description: 'تنظیم تخصصی و فوری دادخواست دستور تخلیه شورا، حکم تخلیه، خلع ید، مطالبه ودیعه، اجرت المثل ایام تصرف و فسخ اجاره مستند به قوانین ثبتی و مدنی در نگارش یار.',
   keywords: [
     'تنظیم دادخواست تخلیه',
