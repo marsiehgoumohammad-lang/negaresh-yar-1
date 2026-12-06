@@ -978,9 +978,9 @@ export const allSamplesList: {
   },
   {
     slug: 'third-party-objection-to-execution',
-    title: 'نمونه دادخواست اعتراض ثالث اجرایی و رفع توقیف مال (مواد ۱۴۶ و ۱۴۷)',
+    title: 'نمونه دادخواست اعتراض ثالث اجرایی برای رفع توقیف ملک و توقف عملیات اجرایی',
     badge: 'اجرای احکام و اعتراض ثالث',
-    description: 'دادخواست اثبات مالکیت شخص ثالث با سند عادی یا رسمی بر مال توقیف‌شده در اجرای احکام و صدور دستور فوری توقف مزایده و رفع توقیف.',
+    description: 'نمونه شکایت اعتراض ثالث اجرایی برای رفع توقیف ملک و درخواست توقف عملیات اجرایی بر پایه مواد ۱۴۶ و ۱۴۷ قانون اجرای احکام مدنی.',
     category: 'اجرای احکام و توقیف اموال',
     href: '/samples/third-party-objection-to-execution',
     data: sampleThirdPartyObjectionToExecutionData,
