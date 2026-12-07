@@ -69,6 +69,18 @@ A new pillar, service, or knowledge article should normally link to existing rel
 
 Do not use a new pillar as a reason to broaden the intent of an existing high-performing sample.
 
+## قواعد الزامی پیاده سازی لینک های داخلی در Next.js
+
+این قواعد برای جلوگیری از خطای ساخت و دیپلوی ورسل لازم الاجرا هستند:
+
+- برای تمام مسیرهای داخلی سایت، در کد JSX فقط از کامپوننت `Link` که از `next/link` وارد شده استفاده کن؛ نمونه صحیح: `<Link href="/samples/example">...</Link>`.
+- در JSX برای مسیرهای داخلی از تگ خام `<a href="/...">` استفاده نکن.
+- در رشته های HTML، محتوای مقاله یا داده های متنی نیز لینک داخلی را به صورت HTML خام با `<a href="/...">` نساز. لینک داخلی باید در ساختار داده ای موجود پروژه (مانند فیلد `href`) تعریف شود و توسط کامپوننت موجود که از `next/link` استفاده می کند نمایش داده شود.
+- برای لینک سازی در صفحات نمونه، ابتدا از فیلدهای ساختاریافته موجود مانند `relatedSamples`، `relatedArticles` و `relatedServices` استفاده کن؛ الگوی رندر فعلی پروژه را تغییر نده.
+- نشانی داخلی، slug، canonical و مسیر مقصد باید از صفحات واقعی و موجود پروژه انتخاب شود. مسیر جدید، لینک حدسی، تغییر URL یا لینک با مقصد نامعتبر ایجاد نکن.
+- لینک خارجی می تواند از تگ `<a>` استفاده کند؛ در صورت باز شدن در زبانه جدید، ویژگی های امنیتی مناسب مانند `rel="noopener noreferrer"` را حفظ کن.
+- پس از هر تغییر لینک، مسیر مقصد را در مخزن بررسی کن و سپس lint، بررسی TypeScript و build تولید را اجرا کن. هیچ خطای build یا lint مرتبط با لینک را نادیده نگیر.
+
 ## HUMAN CONTENT
 
 All new or edited Persian content must:
