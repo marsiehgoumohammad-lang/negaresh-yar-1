@@ -279,7 +279,7 @@ export const sampleThirdPartyObjectionOrdinaryDeedData: SampleLandingData = {
   messengerMessage: 'سلام، درباره دادخواست اعتراض ثالث اجرایی با سند عادی و قولنامه سوال دارم. لطفا راهنمایی بفرمایید.',
 
   publishedAt: '2026-08-20T08:00:00.000Z',
-  updatedAt: '2026-11-08T00:00:00.000Z',
+  updatedAt: '2026-12-07',
   author: { name: 'تیم تحریریه و پژوهش حقوقی نگارش یار', role: 'دپارتمان اجرای احکام مدنی' },
   reviewer: { name: 'دپارتمان پژوهش حقوقی نگارش یار', role: 'بازبینی و نظارت حقوقی' },
   status: 'published',
