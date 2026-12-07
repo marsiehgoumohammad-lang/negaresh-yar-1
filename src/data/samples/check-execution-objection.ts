@@ -326,7 +326,7 @@ export const sampleCheckExecutionObjectionData: SampleLandingData = {
   
       messengerMessage: 'سلام، علیه من اجراییه مستقیم چک صیادی طبق ماده ۲۳ صادر شده و برای بررسی مسیر دعوای ماهوی و درخواست توقف عملیات اجرایی نیاز به تنظیم متن حقوقی دارم.',
   publishedAt: '2026-02-10T08:00:00.000Z',
-  updatedAt: '2026-11-27T00:00:00.000Z',
+  updatedAt: '2026-12-07',
   author: {
     name: 'تیم تحریریه و پژوهش حقوقی نگارش یار',
     role: 'دپارتمان دعاوی تجاری و اجرای احکام',

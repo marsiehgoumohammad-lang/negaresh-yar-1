@@ -382,7 +382,7 @@ export const sampleAuctionCancellationObjectionData: SampleLandingData = {
   messengerMessage: 'سلام، درباره لایحه اعتراض به مزایده اجرای احکام یا دادخواست ابطال مزایده شهرداری سوال دارم. لطفا راهنمایی بفرمایید.',
 
   publishedAt: '2026-08-18T11:00:00.000Z',
-  updatedAt: '2026-11-07T00:00:00.000Z',
+  updatedAt: '2026-12-07',
   author: { name: 'تیم تحریریه و پژوهش حقوقی نگارش یار', role: 'دپارتمان مزایدات و اجرای احکام' },
   reviewer: { name: 'دپارتمان پژوهش حقوقی نگارش یار', role: 'بازبینی و نظارت حقوقی' },
   status: 'published',
