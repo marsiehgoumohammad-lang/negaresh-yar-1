@@ -333,4 +333,4 @@ export const leaderOfficeLetterMetadata: Metadata = {
     siteName: 'نگارش یار',
     type: 'website',
   },
-
+};
