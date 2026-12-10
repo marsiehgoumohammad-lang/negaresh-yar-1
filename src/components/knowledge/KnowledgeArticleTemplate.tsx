@@ -362,7 +362,7 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
   };
 
   return (
-    <div className="space-y-12 sm:space-y-16 py-6 sm:py-10 selection:bg-[#E5C158] selection:text-[#070B15]">
+    <main id="main-content" className="space-y-12 sm:space-y-16 py-6 sm:py-10 selection:bg-[#E5C158] selection:text-[#070B15]">
       {/* Inject Unified Entity Graph Schema */}
       <script
         type="application/ld+json"
@@ -1037,6 +1037,6 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
           </Container>
         </section>
       )}
-    </div>
+    </main>
   );
 }
