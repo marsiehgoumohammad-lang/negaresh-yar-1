@@ -201,6 +201,40 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [copiedLink, setCopiedLink] = useState(false);
 
+  const contextualNoticeLinks: Record<string, { heading: string; description: string; anchor: string }> = {
+    'legal-self-service-guide': {
+      heading: 'ابلاغیه قضایی را از کجا باید مشاهده و پیگیری کرد؟',
+      description: 'اگر در جریان استفاده از خدمات قضایی با ابلاغیه روبه رو شده اید، این راهنما مسیر ورود به عدل ایران، تفاوت ثبت نام ثنا و سامانه ابلاغ و نحوه تشخیص مهلت قانونی را توضیح می دهد.',
+      anchor: 'راهنمای مشاهده و پیگیری ابلاغیه ثنا',
+    },
+    'online-judicial-services-guide': {
+      heading: 'راهنمای تکمیلی مشاهده ابلاغیه در سامانه ثنا',
+      description: 'برای مشاهده اوراق ارسالی و فهم تفاوت تاریخ ابلاغ و تاریخ مشاهده، این راهنمای مرحله به مرحله را بخوانید؛ مهلت هر اقدام بر اساس نوع سند و قانون مربوط تعیین می شود.',
+      anchor: 'مشاهده ابلاغیه در سامانه ثنا',
+    },
+    'corporate-self-service-portal': {
+      heading: 'دسترسی به ابلاغیه های قضایی از درگاه عدل ایران',
+      description: 'اگر برای پیگیری امور قضایی از خدمات الکترونیکی استفاده می کنید، در این راهنما تفاوت حساب ثنا و سامانه ابلاغ و مسیر امن مشاهده ابلاغیه را می خوانید.',
+      anchor: 'ورود به سامانه ابلاغ و مشاهده ابلاغیه',
+    },
+    'how-to-appeal-court-decision': {
+      heading: 'پیش از محاسبه مهلت اعتراض، تاریخ ابلاغ را بررسی کنید',
+      description: 'مهلت واخواهی، تجدیدنظرخواهی و سایر اعتراض ها یکسان نیست. برای تشخیص تاریخ وصول و رؤیت اوراق و تفاوت ابلاغ واقعی و قانونی، راهنمای ابلاغیه ثنا را ببینید.',
+      anchor: 'تفاوت ابلاغ واقعی و قانونی و مهلت اعتراض',
+    },
+    'how-to-read-court-verdict': {
+      heading: 'تاریخ ابلاغ و مهلت اعتراض را در کنار متن دادنامه بررسی کنید',
+      description: 'برای تشخیص مبدأ مهلت واخواهی یا تجدیدنظر، فقط متن رأی کافی نیست؛ نوع ابلاغ، تاریخ وصول و تاریخ مشاهده نیز باید بررسی شود.',
+      anchor: 'راهنمای مشاهده ابلاغیه و تشخیص مهلت قانونی',
+    },
+    'cybercrime-complaint-guide': {
+      heading: 'پیامک مشکوک با موضوع ابلاغ قضایی دریافت کرده اید؟',
+      description: 'برای جلوگیری از ورود به پیوندهای جعلی، مسیر امن بررسی ابلاغیه در درگاه عدل ایران و نکات حفاظت از رمز ثنا و رمز یکبارمصرف را در این راهنما بخوانید.',
+      anchor: 'روش امن بررسی پیامک ابلاغیه و ورود به عدل ایران',
+    },
+  };
+  const contextualNoticeLink = contextualNoticeLinks[data.slug];
+
   const toggleFaq = (idx: number) => {
     setOpenFaq(openFaq === idx ? null : idx);
   };
@@ -999,6 +1033,33 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
           <ThreeServiceDiscovery currentService="knowledge" contextTitle={data.h1Title} />
         </div>
       </Container>
+
+      {contextualNoticeLink && (
+        <Container className="mt-8 max-w-5xl">
+          <section
+            className="rounded-2xl border border-[#E5C158]/25 bg-[#0D1424] p-5 md:p-6"
+            aria-labelledby="related-e-notification-title"
+          >
+            <div className="mb-3 flex items-center gap-2 text-[#E5C158]">
+              <BookOpen className="h-4 w-4" aria-hidden="true" />
+              <span className="text-xs font-bold">راهنمای تکمیلی</span>
+            </div>
+            <h2 id="related-e-notification-title" className="text-base font-bold leading-relaxed text-white md:text-lg">
+              {contextualNoticeLink.heading}
+            </h2>
+            <p className="mt-2 text-sm leading-7 text-slate-200">
+              {contextualNoticeLink.description}
+            </p>
+            <Link
+              href="/knowledge/what-is-e-notification"
+              className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#E5C158] transition-colors hover:text-white"
+            >
+              <span>{contextualNoticeLink.anchor}</span>
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </section>
+        </Container>
+      )}
 
       {/* ---------------------------------------------------- */}
       {/* 3. GOLDEN CTA BANNER AT BOTTOM */}
