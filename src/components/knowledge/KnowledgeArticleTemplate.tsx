@@ -237,7 +237,8 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
     },
     author: {
       '@type': 'Organization',
-      name: 'پژوهشگاه و کارشناسان حقوقی نگارش یار',
+      '@id': 'https://www.negaresh-yar.ir/#organization',
+      name: 'نگارش یار',
       url: 'https://www.negaresh-yar.ir',
     },
     publisher: {
@@ -386,11 +387,11 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
               <li className="text-slate-600">/</li>
               <li>
                 <Link href="/knowledge" className="hover:text-[#E5C158] transition-colors">
-                  پایگاه دانش حقوقی
+                  پایگاه دانش حقوقی و اداری
                 </Link>
               </li>
               <li className="text-slate-600">/</li>
-              <li className="text-[#E5C158] font-semibold">{data.category}</li>
+              <li className="text-[#E5C158] font-semibold">{data.h1Title}</li>
             </ol>
           </nav>
 
@@ -663,11 +664,11 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
                       {item.scenarioTitle}
                     </h3>
                     <p className="text-xs md:text-sm text-slate-100 leading-relaxed">
-                      <strong className="text-white">توضیحات پرونده: </strong>
+                      <strong className="text-white">شرح نمونه: </strong>
                       {item.description}
                     </p>
                     <div className="p-3 rounded-lg bg-slate-900 border border-slate-800/80 text-xs text-emerald-300 font-medium">
-                      <strong>نتیجه حقوقی و دستاورد: </strong>
+                      <strong>نکته مهم: </strong>
                       {item.legalOutcome}
                     </div>
                   </div>
@@ -868,11 +869,11 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
             </div>
             <div className="text-xs md:text-sm text-slate-100 space-y-1">
               <div className="font-bold text-white flex items-center gap-2">
-                <span>تاییدشده توسط هیئت تحریریه نگارش یار</span>
+                <span>محتوای آموزشی نگارش یار</span>
                 <Award className="w-4 h-4 text-[#E5C158]" />
               </div>
               <p className="text-slate-200">
-                این مقاله جنبه آموزشی دارد و جایگزین مشاوره حقوقی نیست؛ پیش از هر اقدام قضایی با وکیل مشورت کنید.
+                این محتوا برای آشنایی با مسیرهای اداری و قضایی تهیه شده است و جایگزین بررسی راهنمای رسمی مرجع مربوط یا دریافت مشاوره تخصصی در موضوعات پیچیده نیست.
               </p>
             </div>
           </div>

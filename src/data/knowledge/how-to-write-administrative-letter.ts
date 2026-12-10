@@ -249,9 +249,9 @@ export const howToWriteAdministrativeLetterData: KnowledgeArticleData = {
 
   relatedArticles: [
     {
-      title: 'نحوه نگارش نامه به رئیس جمهور (سامد ۱۱۱)',
+      title: 'ارسال نامه به دفتر ریاست جمهوری؛ راهنمای سامانه ۱۱۱',
       href: '/knowledge/how-to-write-president-letter',
-      desc: 'ثبت عریضه در سامانه ارتباطات مردمی.',
+      desc: 'راهنمای ثبت درخواست در سامانه رسمی سامد، نگارش متن و پیگیری شناسه ثبت.',
       category: 'نامه های اداری و سازمانی',
     },
     {
