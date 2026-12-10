@@ -179,7 +179,7 @@ export const sampleTemporaryInjunctionCancellationRequestData: SampleLandingData
     },
     {
       title: 'نمونه درخواست قرار تامین خواسته و توقیف اموال',
-      href: '/samples/claim-security-attachment-request',
+      href: '/samples/provisional-attachment-petition',
       badge: 'تامین خواسته',
       desc: 'شرایط صدور و لغو قرار تامین خواسته موضوع مواد ۱۰۸ و ۱۱۲ ق.آ.د.م.',
     },

@@ -180,7 +180,7 @@ export const sampleWaterCompanyLetterData: SampleLandingData = {
     },
     {
       title: 'خدمات کافی‌نت آنلاین و پرتال خدمات الکترونیک آبفا',
-      href: '/online-cafe?service=water-portal',
+      href: '/services/online-cafe',
       badge: 'کافی‌نت آنلاین',
       desc: 'ثبت الکترونیکی درخواست تفکیک کنتور، دریافت سوابق پرداخت و پیگیری کد رهگیری آبفا.',
     },

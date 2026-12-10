@@ -15,6 +15,17 @@ const nextConfig = {
         destination: 'https://www.negaresh-yar.ir/:path*',
         statusCode: 301,
       },
+      // Legacy URLs confirmed as 404; send them to the closest live, relevant page.
+      { source: '/online-cafe', destination: '/services/online-cafe', statusCode: 301 },
+      { source: '/services/legal-petition', destination: '/services/petition-writing', statusCode: 301 },
+      { source: '/services/diya-claim', destination: '/calculators/diya', statusCode: 301 },
+      { source: '/services/settlement-agreement', destination: '/services/contract-drafting', statusCode: 301 },
+      { source: '/samples/insolvency.ts', destination: '/samples/insolvency', statusCode: 301 },
+      { source: '/samples/claim-security-attachment-request', destination: '/samples/provisional-attachment-petition', statusCode: 301 },
+      { source: '/samples/judgment-debt-insolvency-petition', destination: '/samples/insolvency', statusCode: 301 },
+      { source: '/samples/plaintiff-satisfaction-declaration', destination: '/samples/civil-settlement-compromise-contract', statusCode: 301 },
+      { source: '/samples/settlement-report-court-request', destination: '/samples/civil-settlement-compromise-contract', statusCode: 301 },
+      { source: '/samples/inheritance-division-estate-sale', destination: '/samples/inheritance-certificate-petition', statusCode: 301 },
       {
         source: '/legal-ai',
         destination: '/ai-interpreter',

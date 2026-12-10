@@ -92,17 +92,17 @@ export const sampleHearingSessionAdjournmentConsentRequestData: SampleLandingDat
   ],
   "relatedServices": [
     {
-      "title": "تنظیم سازش‌نامه و گزارش اصلاحی",
-      "href": "/services/settlement-agreement",
+      "title": "تنظیم قرارداد صلح و سازش",
+      "href": "/services/contract-drafting",
       "badge": "صلح و سازش",
-      "desc": "تنظیم توافق‌نامه‌های رسمی صلح و متون گزارش اصلاحی قضایی."
+      "desc": "تنظیم قرارداد صلح و سازش با درج شروط و تعهدات مورد توافق طرفین."
     }
   ],
   "relatedSamples": [
     {
-      "title": "درخواست صدور گزارش اصلاحی در دادگاه (ماده ۱۸۴)",
-      "href": "/samples/settlement-report-court-request",
-      "desc": "لایحه ثبت توافق صلح رسمی در دادگاه.",
+      "title": "نمونه قرارداد صلح و سازش",
+      "href": "/samples/civil-settlement-compromise-contract",
+      "desc": "نمونه قرارداد برای ثبت توافق و تعیین تعهدات طرفین در صلح و سازش.",
       "badge": "ماده ۱۸۴ ق.آ.د.م"
     }
   ],

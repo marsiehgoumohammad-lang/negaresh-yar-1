@@ -101,7 +101,7 @@ export const sampleLitigationDamagesPetitionData: SampleLandingData = {
   "relatedServices": [
     {
       "title": "محاسبه و مطالبه خسارت تأخیر",
-      "href": "/services/legal-petition",
+      "href": "/services/petition-writing",
       "badge": "خسارت تأخیر",
       "desc": "محاسبه دقیق خسارت کاهش ارزش پول با ماشین‌حساب بانک مرکزی و تنظیم دادخواست."
     }

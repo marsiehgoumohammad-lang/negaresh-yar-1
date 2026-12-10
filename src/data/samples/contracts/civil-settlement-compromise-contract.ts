@@ -146,12 +146,6 @@ export const sampleCivilSettlementCompromiseContractData: SampleLandingData = {
       badge: "خدمت تخصصی",
       desc: "نگارش سفارشی قرارداد با شروط اختصاصی، وجه التزام و بازبینی حقوقی کامل.",
     },
-    {
-      title: 'تنظیم لایحه اعلام رضایت شاکی در دادگاه',
-      href: '/samples/plaintiff-satisfaction-declaration',
-      badge: 'اوراق قضایی',
-      desc: 'ثبت لایحه رضایت محضری و اعلام گذشت در سامانه ثنا.',
-    },
   ],
 
   relatedArticles: [

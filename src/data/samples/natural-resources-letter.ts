@@ -179,7 +179,7 @@ export const sampleNaturalResourcesLetterData: SampleLandingData = {
     },
     {
       title: 'خدمات کافی‌نت آنلاین و سامانه پنجره واحد زمین',
-      href: '/online-cafe?service=zamin-portal',
+      href: '/services/online-cafe',
       badge: 'کافی‌نت آنلاین',
       desc: 'ثبت الکترونیکی درخواست استعلام مستثنیات، پیگیری اعتراض ماده ۵۶ و آپلود نقشه‌ها.',
     },

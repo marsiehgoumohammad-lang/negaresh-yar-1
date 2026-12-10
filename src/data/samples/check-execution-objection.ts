@@ -285,7 +285,7 @@ export const sampleCheckExecutionObjectionData: SampleLandingData = {
     },
     {
       title: 'نمونه دادخواست اعسار و تقسیط محکوم به (وجه چک)',
-      href: '/samples/judgment-debt-insolvency-petition',
+      href: '/samples/insolvency',
       desc: 'ویژه صادرکنندگانی که اصل بدهی چک را قبول دارند اما متقاضی تقسیط در مهلت ۳۰ روزه هستند.',
       badge: 'اعسار از چک',
     },
